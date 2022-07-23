@@ -1,3 +1,3 @@
 Welcome to the geocodes wiki!
-* [Validation of a data load](dataload_validation)
+* [Validation of a data load](Data Loading Validation Outline)
 
