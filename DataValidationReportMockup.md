@@ -30,6 +30,7 @@ command: `glcon gleaner batch --cfgName {run:config}`
 * public summon bucket url: {}
   * you will need to use an s3 browser like (xx) to see the details rendered
 * link to org prov record?
+* (Which schemas are seen in a few records https://schema.org ... etc)
 
 ### Graph Summary
 [Review the provenance information in the Org and Prov Notebook](https://github.com/gleanerio/notebooks/blob/master/notebooks/exploring/orgAndProv.ipynb)
