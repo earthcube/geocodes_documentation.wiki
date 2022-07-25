@@ -66,7 +66,7 @@ retrieved and milled summary:
 * Link to a (Future) org page, or the org an prov notebook.
 
 ### JSON
-[JSON LD Validation like.. ](https://github.com/gleanerio/notebooks/blob/master/notebooks/validation/shacl_simple.ipynb)
+[JSON LD Validation like.. ](https://github.com/gleanerio/notebooks/blob/master/notebooks/validation/shacl_assay.ipynb)
 * Need a ted haberman spiral ;)
 
 # View Some Individual records
