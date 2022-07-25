@@ -65,9 +65,12 @@ retrieved and milled summary:
 * link to an example search for the repository
 * Link to a (Future) org page, or the org an prov notebook.
 
+### Validate Triples by comparing to JSON-LD
+* for CI, compare all data loaded, be sure triples are in there and what is expected.
+* for Repository, 
 ### JSON
-[JSON LD Validation like.. ](https://github.com/gleanerio/notebooks/blob/master/notebooks/validation/shacl_assay.ipynb)
-* Need a ted haberman spiral ;)
+[JSON LD Validation ted haberman spira.. ](https://github.com/gleanerio/notebooks/blob/master/notebooks/validation/shacl_assay.ipynb)
+
 
 # View Some Individual records
 * provide links to the JSON-LD Schema and SHACL Validation
