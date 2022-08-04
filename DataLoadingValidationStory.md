@@ -84,3 +84,4 @@ possible tooling: https://github.com/gleanerio/notebooks/tree/master/notebooks/v
 * validate jsonld using ?
 * does it have xxxx
 
+## More on prod/CI [testing](https://github.com/MBcode/ec/tree/master/test) workflow stage counts, to spot testing stages against a gold standard
