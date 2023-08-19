@@ -1,5 +1,8 @@
 This is the base story for data loading and validation
-# what do we need do to setup testing
+# what do we need do to setup semi automated testing
+
+there is some integration testing in [GeocodesMetadata](https://github.com/earthcube/GeoCODES-Metadata/tree/main/integrationtesting): 
+
 
 as we go thought this, we need to do more
 
