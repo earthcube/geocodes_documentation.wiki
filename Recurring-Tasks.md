@@ -17,6 +17,7 @@
 
 ## Monthly
 * truncate blazegraph
+* remove unused images from portainer/docker
 * probably run some reports to see about the status of the data
 * (future) create slides on status of repositories for team meeting
 
