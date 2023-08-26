@@ -10,6 +10,8 @@
 ## Daily, or as often as needed
 * check that websites are available
 * check scheduler
+  * are they hung jobs
+  * do the info from the log files look good, or were there connection and loading issues
 
 ## Weekly 
 * check github actions on (facetserarch/geocodes/scheduler/gleaner/nabu) to see if any actions failed and have not been addressed
@@ -38,7 +40,8 @@ You are checking for several things, mainly did the scheduler and docker/portain
 
 * did a scheduler job complete, and not get removed. Restart run after this step
 * is a service detached? is a service running on docker, but not listed in the scheduler. This causes 409 errors, and runs to fail at said step
-* did a job just fail 
+* did a job just fail  (aka job running a long time)
+* look at the log
 
 ### did job complete
 * open portainer, go to server running dagster, click services, search for 'sch' see what is running, and it it is flagged as completed.
@@ -56,3 +59,20 @@ You are checking for several things, mainly did the scheduler and docker/portain
 #### Job seems to be running a long time
 * go to containers, search for 'sch' or SOURCE_NAME
 * open console for container (use /bin/sh);  cd logs, ls -al logs, tail -f some log name, ps -ef, etc
+
+## Log file checks
+In the bucket scheduler/logs are the log for the runs.
+
+| pattern | notes |
+| ------- | ----- |
+| sch_(task)_source_(date).log | standard out/err logs from the container (docker logs) |
+| (source)_task_(date).log | tar file of (/gleaner|/nabu)/logs. | 
+
+Note the (source)...log is actually a tar file, but with the logs it makes it easy to load into a text editor to view.
+You can rename it to .tar and extract the contents.
+
+
+| task |  notes |
+| ---- | -----| 
+|  gleaner | gleaner run |
+| release | nabu release |
