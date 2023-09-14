@@ -33,7 +33,8 @@ open https://github.com/earthcube/geocodes_documentation/actions
 see that actions ran over weekend
 
 ## Website Checks
-
+* AWS CloudWatch checks `https://geocodes.earthcube.org/` every 5 mins. It will send out alarm mails to dev team if it fails.
+* AWS CloudWatch runs query `SELECT * WHERE {?s ?p ?o .} LIMIT 10` under the namespace `geocodes` in blazegraph aws.
 
 ## Scheduler Checks
 You are checking for several things, mainly did the scheduler and docker/portainer lose communication.
