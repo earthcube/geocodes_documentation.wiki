@@ -9,13 +9,16 @@
 
 ## Daily, or as often as needed
 * check that websites are available
+   * need list
 * check scheduler
   * are they hung jobs
+     * "production" https://sched.geocodes-aws-dev.earthcube.org/runs
   * do the info from the log files look good, or were there connection and loading issues
+     * quick browse in the minioadmin for the appropriate bucket  for 'production'
 
 ## Weekly 
 * check github actions on (facetserarch/geocodes/scheduler/gleaner/nabu) to see if any actions failed and have not been addressed
-* check status of 'services' aka graph, s3, running services, disk space.
+* check status of 'services' disk space aka graph, s3, running services, .
 
 ## Monthly
 * truncate blazegraph
